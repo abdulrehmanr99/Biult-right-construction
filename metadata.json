@@ -1,0 +1,6 @@
+{
+  "name": "BuildRight Construction",
+  "description": "Strong Foundations. Brighter Futures. Residential, commercial, and industrial construction services in Nairobi and East Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
